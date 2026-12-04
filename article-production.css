@@ -14,13 +14,14 @@ body {
   width: min(calc(100% - 2rem), 48rem);
   margin: 2rem auto 5rem;
   line-height: 1.5;
+  text-align: center;
 }
 
 .site-header { margin-bottom: 2rem; }
 
 nav {
   display: flex;
-  justify-content: flex-start;
+  justify-content: center;
   gap: 1.25rem;
 }
 
@@ -165,7 +166,8 @@ h2 {
 .document ol,
 .document ul {
   margin: .3rem 0 1rem;
-  padding-left: 2.2rem;
+  padding-left: 0;
+  list-style-position: inside;
 }
 
 .document li { margin: .15rem 0; }

@@ -8,21 +8,23 @@
   font-synthesis: none;
 }
 * { box-sizing: border-box; }
-body { margin: 40px; line-height: 1.5; }
+body { margin: 40px; line-height: 1.5; text-align: center; }
 .site-header { margin-bottom: 16px; }
 nav { display: inline-flex; align-items: baseline; gap: 6px; border-bottom: 1px solid currentColor; padding-bottom: 5px; font-size: 18px; }
 a { color: inherit; text-decoration: none; }
 a:hover { text-decoration: underline; text-underline-offset: 3px; }
 a:focus-visible { outline: 2px solid #1875bd; outline-offset: 4px; }
 nav a[aria-current="page"] { font-weight: 500; }
-main { max-width: 720px; }
+main { max-width: 720px; margin-inline: auto; }
 p { margin: 0 0 16px; }
-.home-links { list-style: none; margin: 28px 0 0; padding: 0; }
-.post-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 20px; }
-.post-list li { display: grid; grid-template-columns: 32px 300px auto; align-items: center; gap: 20px; width: fit-content; }
-.post-list a { display: flex; align-items: center; min-height: 44px; padding: 10px 14px; border: 2px solid #333; border-radius: 5px; background: #d5edfc; }
-.post-list li > span { font-size: 14px; transform: scaleX(1.8); transform-origin: left center; }
-.post-list time { white-space: nowrap; color: #525252; }
+.archive { max-width: 480px; padding-top: 8px; }
+.archive h1 { font-size: 20px; font-weight: 500; margin: 0 0 20px; }
+.archive h2 { font-size: 14px; margin: 0 0 8px; }
+.post-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.post-list a { display: flex; align-items: baseline; justify-content: center; gap: 14px; padding: 10px 12px; border: 1px solid #c9c9c9; border-radius: 2px; background: #e9e9e9; box-shadow: 0 1px 2px rgb(0 0 0 / 4%); transition: box-shadow 150ms, background 150ms; }
+.post-list a:hover { text-decoration: none; background: #dedede; box-shadow: 0 2px 5px rgb(0 0 0 / 8%); }
+.post-list time { flex-shrink: 0; white-space: nowrap; color: #737373; font-size: 12px; font-variant-numeric: tabular-nums; }
+.post-list a span { min-width: 0; }
 h1, h2, h3, h4, h5, h6 { font-size: 14px; line-height: 1.5; }
 .document { max-width: 680px; font-size: 14px; }
 .document h1 { margin: 0 0 4px; }
@@ -36,6 +38,5 @@ h1, h2, h3, h4, h5, h6 { font-size: 14px; line-height: 1.5; }
 .document .impact { font-style: italic; }
 @media (max-width: 640px) {
  body { margin: 24px 20px; }
- .post-list li { grid-template-columns: 16px minmax(0, 1fr); width: 100%; gap: 8px 14px; }
- .post-list time { grid-column: 2; }
+ .post-list a { gap: 10px; }
 }
