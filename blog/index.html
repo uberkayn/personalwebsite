@@ -5,13 +5,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Blog</title>
     <style>
-      .post-list { max-width: 640px; padding-left: 24px; }
-      .post-list li { margin: 12px 0; }
-      .post-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: clamp(20px, 6vw, 80px); align-items: baseline; }
+      .post-list { max-width: 1050px; padding-left: 24px; }
+      .post-list li { margin: 16px 0; }
+      .post-row { display: grid; grid-template-columns: 260px minmax(0, 1fr) auto; gap: 32px; align-items: baseline; }
+      .post-summary { color: #888; font-size: 0.875em; font-style: italic; text-align: left; }
       .post-row time { color: #888; text-align: right; white-space: nowrap; }
-      @media (max-width: 480px) {
-        .post-row { column-gap: 16px; }
-        .post-row time { font-size: 0.85em; }
+      @media (max-width: 760px) {
+        .post-row { grid-template-columns: minmax(0, 1fr) auto; gap: 4px 16px; }
+        .post-summary { grid-column: 1; grid-row: 2; }
+        .post-row time { grid-column: 2; grid-row: 1; font-size: 0.85em; }
       }
     </style>
   </head>
@@ -24,9 +26,9 @@
       <h1>Blog</h1>
       <h2>2026</h2>
       <ul class="post-list" aria-label="Blog posts">
-        <li><div class="post-row"><a href="/blog/climbing-the-corporate-ladder/">Bouldering your corperate ladder</a><time datetime="2026-12-13">Dec 13, 2026</time></div></li>
-        <li><div class="post-row"><a href="/blog/live-streaming-needs-to-last/">Streaming as a Medium for content</a><time datetime="2026-09-27">Sep 27, 2026</time></div></li>
-        <li><div class="post-row"><a href="/blog/keep-your-audience-small/">Keep your audience small</a><time datetime="2026-09-11">Sep 11, 2026</time></div></li>
+        <li><div class="post-row"><a href="/blog/climbing-the-corporate-ladder/">Bouldering your corperate ladder</a><span class="post-summary">(observations on white collar jobs and promotions)</span><time datetime="2026-12-13">Dec 13, 2026</time></div></li>
+        <li><div class="post-row"><a href="/blog/live-streaming-needs-to-last/">Streaming as a Medium for content</a><span class="post-summary">(Why Twitch has the potential to be the most important, durable, and relevant social platform)</span><time datetime="2026-09-27">Sep 27, 2026</time></div></li>
+        <li><div class="post-row"><a href="/blog/keep-your-audience-small/">Keep your audience small</a><span class="post-summary">(Why content creators fall off)</span><time datetime="2026-09-11">Sep 11, 2026</time></div></li>
       </ul>
     </main>
   </body>
